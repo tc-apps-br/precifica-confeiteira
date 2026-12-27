@@ -5,54 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Precifica Confeiteira — TC Apps</title>
 <meta name="description" content="Calcule o custo real das suas receitas e o preço certo para vender com lucro. Dados salvos só no seu aparelho.">
-<meta name="theme-color" content="#4a2545">
+<meta name="theme-color" content="#2E1F18">
 <style>
-:root{--bg:#faf7f5;--card:#fff;--ink:#2b2129;--muted:#7a6b76;--brand:#4a2545;--brand2:#8a4b7c;--accent:#c98a2d;--ok:#1e7d4f;--danger:#b3261e;--line:#eadfe6;--radius:14px}
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+:root{--bg:#FAF6F1;--card:#FFFDF9;--ink:#2E1F18;--espresso:#2E1F18;--muted:#7C6A5E;--caramel:#C86D3B;--caramel-dark:#A8552A;--sage:#3E6B52;--sage-light:#A9D3B8;--danger:#B3261E;--line:#EADBCB;--radius:18px;--shadow:0 10px 30px rgba(94,58,32,.10),0 2px 8px rgba(94,58,32,.06)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:84px}
-header{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:22px 18px 18px}
-header h1{font-size:1.35rem;letter-spacing:.2px}
-header p{opacity:.88;font-size:.88rem;margin-top:4px}
-main{max-width:640px;margin:0 auto;padding:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(74,37,69,.06)}
-.card h2{font-size:1.02rem;margin-bottom:10px;color:var(--brand)}
-label{display:block;font-size:.82rem;font-weight:600;color:var(--muted);margin:10px 0 4px}
-input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:#fff;color:var(--ink)}
-input:focus,select:focus{outline:2px solid var(--brand2);border-color:transparent}
-.row{display:flex;gap:10px}.row>*{flex:1}
-button{cursor:pointer;border:none;border-radius:10px;padding:12px 16px;font-size:.95rem;font-weight:600}
-.btn{background:var(--brand);color:#fff;width:100%;margin-top:14px}
-.btn:active{background:var(--brand2)}
-.btn-sec{background:#f3e9f0;color:var(--brand)}
-.btn-danger{background:#fdecea;color:var(--danger)}
-.btn-sm{padding:8px 12px;font-size:.85rem;width:auto;margin-top:0}
-.item{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
-.item-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.item h3{font-size:1rem}
-.sub{color:var(--muted);font-size:.85rem;margin-top:2px}
-.price{font-size:1.15rem;font-weight:800;color:var(--ok);white-space:nowrap}
-.actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.empty{text-align:center;color:var(--muted);padding:22px 10px;font-size:.92rem}
-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:10}
-nav button{flex:1;background:none;border-radius:0;padding:12px 4px calc(12px + env(safe-area-inset-bottom));color:var(--muted);font-size:.85rem}
-nav button.active{color:var(--brand);box-shadow:inset 0 3px 0 var(--accent)}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 420px at 50% -120px,#F3E2D0 0,var(--bg) 58%);color:var(--ink);padding-bottom:92px;line-height:1.45}
+header{background:linear-gradient(150deg,#3A271C 0,var(--espresso) 55%,#241610 100%);color:#FAF6F1;padding:30px 20px 26px;border-bottom:4px solid var(--caramel);position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-70px;top:-70px;width:210px;height:210px;border-radius:50%;border:34px solid rgba(200,109,59,.18)}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#E8B48C;margin-bottom:8px}
+header h1{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-size:2rem;line-height:1.08;font-weight:700;letter-spacing:.2px;max-width:640px;margin:0 auto;position:relative;z-index:1}
+header p,.eyebrow{max-width:640px;margin-left:auto;margin-right:auto;position:relative;z-index:1}
+header p{color:#EADBCB;font-size:.95rem;margin-top:10px;max-width:560px}
+.badge{display:inline-block;margin-left:max(0px,calc((100% - 640px)/2));margin-top:14px;background:rgba(200,109,59,.18);border:1px solid rgba(232,180,140,.55);color:#F6D9BE;border-radius:999px;padding:6px 12px;font-size:.78rem;font-weight:700;position:relative;z-index:1}
+main{max-width:640px;margin:0 auto;padding:18px 16px 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:16px;box-shadow:var(--shadow)}
+.card h2{font-family:"Fraunces",Georgia,serif;font-size:1.22rem;margin-bottom:12px;color:var(--espresso)}
+.card h2::after{content:"";display:block;width:38px;height:3px;border-radius:99px;background:var(--caramel);margin-top:7px}
+label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin:14px 0 6px}
+input,select{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;background:#FFF;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+input::placeholder{color:#B7A294}
+input:focus,select:focus{outline:none;border-color:var(--caramel);box-shadow:0 0 0 3px rgba(200,109,59,.20)}
+.row{display:flex;gap:12px}.row>*{flex:1;min-width:0}
+button{cursor:pointer;border:none;border-radius:12px;padding:13px 16px;font:inherit;font-size:.95rem;font-weight:700;transition:transform .08s,background .15s,box-shadow .15s}
+button:active{transform:translateY(1px)}
+.btn{background:linear-gradient(135deg,var(--caramel),var(--caramel-dark));color:#FFF;width:100%;margin-top:16px;min-height:52px;box-shadow:0 8px 18px rgba(200,109,59,.28)}
+.btn-sec{background:#F6E8D8;color:var(--espresso);box-shadow:none}
+.btn-danger{background:#FDECEA;color:var(--danger);box-shadow:none}
+.btn-sm{padding:10px 14px;font-size:.86rem;width:auto;margin-top:0;min-height:42px}
+.item{border:1px solid var(--line);background:#FFF;border-radius:14px;padding:15px;margin-bottom:11px;box-shadow:0 4px 14px rgba(94,58,32,.05)}
+.item-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.item h3{font-size:1.02rem}
+.sub{color:var(--muted);font-size:.86rem;margin-top:3px}
+.price{font-size:1.22rem;font-weight:800;color:var(--sage);white-space:nowrap}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.empty{text-align:center;color:var(--muted);padding:30px 18px;font-size:.94rem;border:1.5px dashed #DCC3A8;border-radius:14px;background:#FBF3E8;line-height:1.6}
+.empty::before{content:"✦";display:block;font-size:1.5rem;color:var(--caramel);margin-bottom:8px}
+nav{position:fixed;bottom:0;left:0;right:0;background:rgba(255,253,249,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;z-index:10;box-shadow:0 -8px 24px rgba(94,58,32,.08)}
+nav button{flex:1;background:none;border-radius:0;padding:14px 4px calc(14px + env(safe-area-inset-bottom));color:var(--muted);font-size:.88rem}
+nav button.active{color:var(--caramel-dark);box-shadow:inset 0 3px 0 var(--caramel)}
 .view{display:none}.view.active{display:block}
-.result{background:#f7f0f5;border-radius:12px;padding:14px;margin-top:14px}
-.result .line{display:flex;justify-content:space-between;padding:5px 0;font-size:.93rem}
-.result .total{border-top:1px dashed var(--brand2);margin-top:8px;padding-top:10px;font-weight:800;font-size:1.08rem;color:var(--brand)}
+.result{background:linear-gradient(150deg,#3A271C,var(--espresso));color:#FAF6F1;border-radius:16px;padding:18px;margin-top:18px;box-shadow:0 14px 30px rgba(46,31,24,.28)}
+.result .line{display:flex;justify-content:space-between;gap:14px;padding:6px 0;font-size:.94rem;color:#EADBCB}
+.result .line span:last-child{font-weight:700;color:#FFF;white-space:nowrap}
+.result .total{border-top:1px dashed rgba(232,180,140,.6);margin-top:10px;padding-top:13px;font-weight:800;font-size:1.12rem;color:#FFF}
+.result .total span:last-child{color:#F0B27E;font-size:1.35rem}
+.result .line:last-child span:last-child{color:var(--sage-light)}
 .ing-row{display:flex;gap:8px;margin-bottom:8px;align-items:center}
-.ing-row select{flex:2}.ing-row input{flex:1}
-.ing-row button{flex:0 0 auto;background:#fdecea;color:var(--danger);padding:12px}
-.hint{font-size:.82rem;color:var(--muted);margin-top:6px;line-height:1.45}
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20;max-width:92vw;text-align:center}
+.ing-row select{flex:2;min-width:0}.ing-row input{flex:1;min-width:0}
+.ing-row button{flex:0 0 auto;background:#FDECEA;color:var(--danger);padding:12px;min-height:48px;min-width:48px}
+.hint{font-size:.85rem;color:var(--muted);margin-top:8px;line-height:1.55}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:100px;background:var(--espresso);color:#FAF6F1;padding:12px 19px;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20;max-width:92vw;text-align:center;box-shadow:0 10px 24px rgba(46,31,24,.3)}
 .toast.show{opacity:1}
-footer{text-align:center;color:var(--muted);font-size:.8rem;padding:6px 16px 18px}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:8px 16px 20px}
+@media (max-width:420px){header h1{font-size:1.72rem}.card{padding:17px}.result .total{font-size:1rem}.result .total span:last-child{font-size:1.18rem}}
 </style>
 </head>
 <body>
 <header>
+  <div class="eyebrow">TC Apps · Mini app</div>
   <h1>Precifica Confeiteira</h1>
   <p>Custo real da receita e preço certo para vender com lucro. Seus dados ficam só neste aparelho.</p>
+  <span class="badge">Preço certo, lucro de verdade</span>
 </header>
 <main>
   <!-- RECEITAS -->
