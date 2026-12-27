@@ -7,7 +7,7 @@ auditado). **Nada postado ainda** — material pronto para o Tiago aprovar.
 - Página de venda: https://tc-apps-br.github.io/precifica-confeiteira/venda.html
 - Preço de lançamento: **R$ 19,90 pagamento único** (depois R$ 29,90–39,90)
 - Cobrança: Pix direto — **chave Pix é decisão do Tiago, não inventada aqui**
-- WhatsApp de venda: **número a confirmar pelo Tiago** (placeholder na página)
+- WhatsApp de venda: **(68) 98107-5100** — botão da página ligado em 27/12/2026 para https://wa.me/5568981075100 com mensagem "Quero o Precifica Confeiteira por R$ 19,90"
 
 ## Imagens (pasta `divulgacao/`, 4:5, JPG + WebP)
 
@@ -77,6 +77,5 @@ faz isso no celular, quem quiser testar é só pedir que mando o link. 🧁
 
 ## O que falta (decisão do Tiago)
 
-1. Número de WhatsApp de venda para o botão da página (placeholder visível)
-2. Chave Pix de cobrança
-3. Aprovar postar (canais/contas) — nada foi postado nesta preparação
+1. Chave Pix de cobrança (ainda não passada pelo Tiago)
+2. Aprovar postar (canais/contas) — nada foi postado nesta preparação
